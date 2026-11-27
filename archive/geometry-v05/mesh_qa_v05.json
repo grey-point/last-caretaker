@@ -1,0 +1,48 @@
+{
+  "baseline_v04_outer_hull_merged_layer": {
+    "faces": 4272,
+    "connected_components": 356,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": false,
+    "nonmanifold_edges": 0,
+    "signed_volume_m3": -101.75,
+    "degenerate_triangles": 0,
+    "extents_m": [
+      53.95,
+      19.48,
+      7.66
+    ]
+  },
+  "revised_port_hull": {
+    "faces": 484,
+    "connected_components": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "nonmanifold_edges": 0,
+    "signed_volume_m3": 1063.59,
+    "degenerate_triangles": 0,
+    "extents_m": [
+      54.0,
+      5.12,
+      7.25
+    ]
+  },
+  "revised_starboard_hull": {
+    "faces": 484,
+    "connected_components": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "nonmanifold_edges": 0,
+    "signed_volume_m3": 1063.59,
+    "degenerate_triangles": 0,
+    "extents_m": [
+      54.0,
+      5.12,
+      7.25
+    ]
+  },
+  "scope": "QA of the two structural hull solids only. GLB also contains other intersecting v0.4 components that are NOT boolean-unioned or qualified for physics/gameplay."
+}
