@@ -1,0 +1,186 @@
+{
+  "units": "meters",
+  "axes": {
+    "x": "stern 0 to bow +54",
+    "y": "port negative; starboard positive",
+    "z": "up"
+  },
+  "fixed_envelope_m": {
+    "length": 54,
+    "beam": 19.6
+  },
+  "bow": {
+    "note": "Bow lower segment sweeps aft towards waterline; upper segment sweeps aft as it rises, so x is greatest at z 4.65",
+    "tip_elevations_z_m": [
+      0.95,
+      1.52,
+      2.75,
+      4.65,
+      5.25,
+      6.11,
+      6.48
+    ],
+    "tip_longitudinal_x_m": [
+      50.45,
+      50.9,
+      52.16,
+      53.92,
+      53.42,
+      52.47,
+      52.03
+    ],
+    "tip_half_width_m": [
+      0,
+      0.84,
+      1.27,
+      1.65,
+      1.52,
+      1.24,
+      0
+    ],
+    "visible_recess_elevation_m": [
+      3.05,
+      4.45
+    ]
+  },
+  "stern": {
+    "upper_chine_stations_x_z_m": [
+      [
+        0,
+        4.45
+      ],
+      [
+        1.5,
+        4.75
+      ],
+      [
+        4,
+        5.45
+      ],
+      [
+        7,
+        6.35
+      ],
+      [
+        11,
+        7.45
+      ],
+      [
+        16,
+        7.5
+      ],
+      [
+        43,
+        7.5
+      ],
+      [
+        47,
+        7.1
+      ],
+      [
+        50,
+        6.5
+      ],
+      [
+        54,
+        5.35
+      ]
+    ],
+    "half_width_stations_x_halfbeam_m": [
+      [
+        0,
+        1.62
+      ],
+      [
+        1.5,
+        1.87
+      ],
+      [
+        4,
+        2.16
+      ],
+      [
+        8,
+        2.56
+      ],
+      [
+        42,
+        2.56
+      ],
+      [
+        46,
+        2.49
+      ],
+      [
+        49,
+        2.25
+      ],
+      [
+        51,
+        1.75
+      ],
+      [
+        53,
+        1.05
+      ],
+      [
+        54,
+        0.32
+      ]
+    ],
+    "lower_chine_stations_x_z_m": [
+      [
+        0,
+        1.0
+      ],
+      [
+        3,
+        0.35
+      ],
+      [
+        7,
+        0.25
+      ],
+      [
+        47,
+        0.3
+      ],
+      [
+        50,
+        0.5
+      ],
+      [
+        54,
+        1.75
+      ]
+    ]
+  },
+  "underdeck": {
+    "partial_roof_x_m": [
+      5,
+      10.1
+    ],
+    "landing_x_m": [
+      12,
+      19.6
+    ],
+    "landing_length_m": 7.6,
+    "landing_width_m": 8.55,
+    "landing_floor_z_m": 3.74,
+    "port_starboard_door_interval_x_m": [
+      17,
+      20
+    ],
+    "door_height_z_m": [
+      3.84,
+      6.55
+    ],
+    "dock_opening_port_to_starboard_m": 8.3
+  },
+  "unchanged_layout": {
+    "bridge": "starboard, as in approved v0.3 model, x ~28.3\u201337.5",
+    "gyro_deck": "offset port, x32.7\u201347.9, width13.1",
+    "watercraft_berth": "stern centerline"
+  },
+  "implementation_notes": "Edit the tip arrays and stern station values to alter hull profile. Edit relevant constants in build_v04.py for detailed deck geometry. No real-time GLB updates from the browser viewer."
+}
