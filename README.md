@@ -1,21 +1,15 @@
 # The Last Caretaker
 
-Private design archive for the catamaran project. The model is a standalone design/inspection tool, not an installable game mod.
+Catamaran design project for the game The Last Caretaker. The standalone HTML tools are for reviewing geometry and dimensions; they are not installable game mods.
 
-## Recovery baseline
+## Available files
 
-- Latest recovered designer: V6 (October 25, 2026).
-- Earlier recoverable designers: V5 and V01.
-- Original V5 design notes and next-iteration review are in `docs/`.
-- The recovered source archive also contains the original designer HTML files, PDF design review, two concept images and SHA-256 manifest. These large artifacts still need to be imported into this repository.
-- The V4 inspector was located but its original file export is unavailable. Other original source exports and reference assets have not been recovered.
+- [V6 dimensioner](archive/dimensioner-v06/dimensioner_v06.html)
+- [V4 dimensioner](archive/dimensioner-v04/dimensioner_v04.html) and [V4 inspector](archive/v4/Last_Caretaker_Catamaran_Inspector_V4.html)
+- [Early parametric editor](archive/parametric-editor/Last_Caretaker_Catamaran_Dimensioner_V1.html)
+- [V4 design parameters](archive/geometry-v04/design_parameters_v04.json) and [V5 geometry QA](archive/geometry-v05/mesh_qa_v05.json)
+- [Design notes and reviews](docs/), including V5 and V6 notes.
 
-## Repository layout
+The full V6 and V5 designers, early interactive model, PDF design review and concept artwork were recovered separately but are not yet committed here. The V6 dimensioner is not the full V6 designer.
 
-- `current/`: latest verified designer
-- `archive/`: superseded designer versions
-- `docs/`: design reviews and notes
-- `reference/`: original reference and concept art
-- `MANIFEST.json`: recovered artifact provenance and checksums
-
-Do not regenerate original models or imply game compatibility merely to fill gaps. Keep previous versions unchanged. Validate the latest designer and verify docking/build constraints against the installed game before further development.
+Keep the full current designer in `current/` once imported, older versions in `archive/` and supporting notes in `docs/`. Retain original files without substituting regenerated geometry. Game compatibility and build constraints still require validation.
